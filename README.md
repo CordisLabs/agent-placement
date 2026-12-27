@@ -12,7 +12,7 @@ The study holds the task, the harness configuration and the controller fixed and
 varies **only the control layer** at which an agent executes, defined purely by
 **decision cadence** and **telemetry staleness**.
 
-![The control layer fixes two things at once](docs/figures/layers.png)
+![The control layer fixes two things at once](https://cdn.jsdelivr.net/gh/CordisLabs/agent-placement@main/docs/figures/layers.png)
 
 ---
 
@@ -70,7 +70,7 @@ Recomputes the study's factorial live (~9 s on a laptop), prints the layer
 table, then prints the shipped language-model table. Every printed number is
 either recomputed now or read from a shipped CSV.
 
-![Core result](docs/figures/result.png)
+![Core result](https://cdn.jsdelivr.net/gh/CordisLabs/agent-placement@main/docs/figures/result.png)
 
 *Left: success per scenario at each layer, with the pooled means. Right: the
 step-budget sweep — once the budget stops binding, the three layers converge.*
